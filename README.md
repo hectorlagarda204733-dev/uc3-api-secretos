@@ -15,8 +15,11 @@ git push
 npm ci
 ```
 
-El `package-lock.json` del repositorio fija una versión vulnerable de `lodash`
-**solo por motivos didácticos**. No uses este estado para servicios reales.
+El commit inicial de la práctica (`90fce22`) fijaba `lodash@4.17.15`
+**solo por motivos didácticos**. Dependabot corrigió el lockfile
+en el [PR #1](https://github.com/hectorlagarda204733-dev/uc3-api-secretos/pull/1);
+`main` ahora usa `lodash@4.18.1`. Si repites el ejercicio, hazlo en
+un Codespace o clon de laboratorio y no vuelvas a publicar la versión vulnerable.
 
 ## 2. Gitleaks: fuga local sin push
 
@@ -110,13 +113,14 @@ almacenamiento persistente y auditoría gestionada.
 
 ## 5. Dependabot y cierre
 
-En GitHub, activa `Settings > Security and quality > Dependabot alerts`
+En esta práctica se activaron `Dependabot alerts`
 y `Dependabot security updates`. Revisa la alerta de lodash, su
 **CVE/GHSA/CVSS/CWE concretos** y el PR sugerido. Lee el diff antes
 de fusionarlo. Aunque el PDF indica `lodash >=4.17.21` para
 CVE-2021-23337, en 2026 también existe CVE-2026-4800 (afecta hasta
 4.17.23): se necesita **lodash >=4.18.0**, mejor **4.18.1 o posterior**.
-Hay varias alertas para 4.17.15: registra los detalles de la alerta real.
+Hubo cinco alertas para 4.17.15: la #5 es CVE-2026-4800,
+CVSS 8.1, CWE-94; registra los detalles de la alerta real.
 
 ```bash
 git pull
