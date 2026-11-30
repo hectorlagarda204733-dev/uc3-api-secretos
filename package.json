@@ -1,0 +1,27 @@
+{
+  "name": "uc3-api-secretos",
+  "version": "1.0.0",
+  "description": "Práctica académica de gestión segura de secretos",
+  "main": "server.js",
+  "scripts": {
+    "test": "node test-api.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hectorlagarda204733-dev/uc3-api-secretos.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hectorlagarda204733-dev/uc3-api-secretos/issues"
+  },
+  "homepage": "https://github.com/hectorlagarda204733-dev/uc3-api-secretos#readme",
+  "dependencies": {
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "lodash": "4.17.15"
+  }
+}
